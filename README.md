@@ -6,6 +6,8 @@ You can read the original papers on [Arxiv](https://arxiv.org/).
 
 If you are a beginner in LLM Agent, I recommend you to read [Shunyu Yao's papers](https://ysymyth.github.io/) one by one.
 
+You can also read on [notion](https://www.notion.so/notes-214b75451d4f8088a7b9cf2857ecd90a).
+
 ## classic papers
 
 [ReAct](ReAct.md)
